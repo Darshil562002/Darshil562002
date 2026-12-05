@@ -8,7 +8,7 @@
 
 ### What I work on
 
-| | |
+| Area | What that looks like |
 |---|---|
 | **Market entry & expansion** | Market sizing, prioritisation and go-to-market plans, backed by data you can check |
 | **Lead generation systems** | Fast landing pages, interactive campaigns and lead capture on Vercel + Supabase |
