@@ -19,6 +19,7 @@
 
 | Project | The business question | Built with |
 |---|---|---|
+| [**Lead-capture spin wheel**](https://github.com/Darshil562002/lead-capture-spin-wheel) | How do you turn event footfall into qualified, consented leads? Built for and used at a study-abroad fair. | Vite · Supabase · Vercel |
 | [**RERA Guardian**](https://github.com/Darshil562002/rera-guardian-dubai-rent-gap) | Do Dubai rent renewals stay within the Decree 43 cap, and which buildings run above the market index? | Python package · CLI · Plotly Dash · 38 tests |
 | [**JioMart Tier 2/3 expansion**](https://github.com/Darshil562002/jiomart-tier2-3-expansion-analysis) | Which smaller Indian cities should a retailer enter next? | Python · SQL · pandas |
 | [**Falcon 9 landing prediction**](https://github.com/Darshil562002/spacex-falcon9-landing-prediction) | Can launch data predict first-stage landing success, and so launch cost? | Python · scikit-learn · Folium · Dash |
